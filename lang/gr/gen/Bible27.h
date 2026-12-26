@@ -14,8 +14,6 @@ class Bible27
 	struct gr10	{ int val; const char *msg; };
 	struct gr11	{ int val; const char *msg; };
 	struct gr12	{ int val; const char *msg; };
-	struct gr13	{ int val; const char *msg; };
-	struct gr14	{ int val; const char *msg; };
 public:
 static void view1() {
 struct gr1 poems[] = {
@@ -431,16 +429,6 @@ struct gr12 poems[] = {
 	{11, "11 Και από του καιρού, καθ' ον η παντοτεινή θυσία αφαιρεθή και το βδέλυγμα της ερημώσεως στηθή, θέλουσιν είσθαι ημέραι χίλιαι διακόσιαι και ενενήκοντα."},
 	{12, "12 Μακάριος όστις υπομείνη και φθάση εις ημέρας χιλίας τριακοσίας και τριάκοντα πέντε."},
 	{13, "13 Αλλά συ ύπαγε, έως του τέλους· και θέλεις αναπαυθή και θέλεις σταθή εν τω κλήρω σου εις το τέλος των ημερών."},
-};
-size_t npoems = sizeof poems / sizeof poems[0];size_t i;for (i=0; i < npoems; ++i) {printf("%s\n", poems[i].msg);}
-}
-static void view13() {
-struct gr13 poems[] = {
-};
-size_t npoems = sizeof poems / sizeof poems[0];size_t i;for (i=0; i < npoems; ++i) {printf("%s\n", poems[i].msg);}
-}
-static void view14() {
-struct gr14 poems[] = {
 };
 size_t npoems = sizeof poems / sizeof poems[0];size_t i;for (i=0; i < npoems; ++i) {printf("%s\n", poems[i].msg);}
 }

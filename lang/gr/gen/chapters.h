@@ -913,8 +913,6 @@ void book27() {
 	else if(chapter==10) Bible27::view10();
 	else if(chapter==11) Bible27::view11();
 	else if(chapter==12) Bible27::view12();
-	else if(chapter==13) Bible27::view13();
-	else if(chapter==14) Bible27::view14();
 }
 void book28() {
 	if(chapter==1) Bible28::view1();

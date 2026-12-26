@@ -14,8 +14,6 @@ class Bible27
 	struct en10	{ int val; const char *msg; };
 	struct en11	{ int val; const char *msg; };
 	struct en12	{ int val; const char *msg; };
-	struct en13	{ int val; const char *msg; };
-	struct en14	{ int val; const char *msg; };
 public:
 static void view1() {
 struct en1 poems[] = {
@@ -431,16 +429,6 @@ struct en12 poems[] = {
 	{11, "11 And from the time that the daily sacrifice shall be taken away, and the abomination that maketh desolate set up, there shall be a thousand two hundred and ninety days."},
 	{12, "12 Blessed is he that waiteth, and cometh to the thousand three hundred and five and thirty days."},
 	{13, "13 But go thou thy way till the end be: for thou shalt rest, and stand in thy lot at the end of the days."},
-};
-size_t npoems = sizeof poems / sizeof poems[0];size_t i;for (i=0; i < npoems; ++i) {printf("%s\n", poems[i].msg);}
-}
-static void view13() {
-struct en13 poems[] = {
-};
-size_t npoems = sizeof poems / sizeof poems[0];size_t i;for (i=0; i < npoems; ++i) {printf("%s\n", poems[i].msg);}
-}
-static void view14() {
-struct en14 poems[] = {
 };
 size_t npoems = sizeof poems / sizeof poems[0];size_t i;for (i=0; i < npoems; ++i) {printf("%s\n", poems[i].msg);}
 }

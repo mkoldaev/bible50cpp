@@ -14,8 +14,6 @@ class Bible27
 	struct zh10	{ int val; const char *msg; };
 	struct zh11	{ int val; const char *msg; };
 	struct zh12	{ int val; const char *msg; };
-	struct zh13	{ int val; const char *msg; };
-	struct zh14	{ int val; const char *msg; };
 public:
 static void view1() {
 struct zh1 poems[] = {
@@ -431,16 +429,6 @@ struct zh12 poems[] = {
 	{11, "11 从除掉常献的燔祭，并设立那行毁坏可憎之物的时候，必有一千二百九十日。"},
 	{12, "12 等到一千三百三十五日的，那人便为有福。"},
 	{13, "13 你且去等候结局，因为你必安歇。到了末期，你必起来，享受你的福分。"},
-};
-size_t npoems = sizeof poems / sizeof poems[0];size_t i;for (i=0; i < npoems; ++i) {printf("%s\n", poems[i].msg);}
-}
-static void view13() {
-struct zh13 poems[] = {
-};
-size_t npoems = sizeof poems / sizeof poems[0];size_t i;for (i=0; i < npoems; ++i) {printf("%s\n", poems[i].msg);}
-}
-static void view14() {
-struct zh14 poems[] = {
 };
 size_t npoems = sizeof poems / sizeof poems[0];size_t i;for (i=0; i < npoems; ++i) {printf("%s\n", poems[i].msg);}
 }

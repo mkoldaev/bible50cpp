@@ -14,8 +14,6 @@ class Bible27
 	struct tr10	{ int val; const char *msg; };
 	struct tr11	{ int val; const char *msg; };
 	struct tr12	{ int val; const char *msg; };
-	struct tr13	{ int val; const char *msg; };
-	struct tr14	{ int val; const char *msg; };
 public:
 static void view1() {
 struct tr1 poems[] = {
@@ -426,16 +424,6 @@ struct tr12 poems[] = {
 	{11, "11 ‹‹Günlük sununun kaldırılıp yıkıcı iğrenç şeyin konduğu zamandan başlayarak 1 290 gün geçecek."},
 	{12, "12 Bekleyip 1 335 güne ulaşana ne mutlu!"},
 	{13, "13 ‹‹Sana gelince, ey Daniel, son gelinceye dek yoluna devam et. Rahatına kavuşacak ve günlerin sonunda ödülünü almak için uyanacaksın.››"},
-};
-size_t npoems = sizeof poems / sizeof poems[0];size_t i;for (i=0; i < npoems; ++i) {printf("%s\n", poems[i].msg);}
-}
-static void view13() {
-struct tr13 poems[] = {
-};
-size_t npoems = sizeof poems / sizeof poems[0];size_t i;for (i=0; i < npoems; ++i) {printf("%s\n", poems[i].msg);}
-}
-static void view14() {
-struct tr14 poems[] = {
 };
 size_t npoems = sizeof poems / sizeof poems[0];size_t i;for (i=0; i < npoems; ++i) {printf("%s\n", poems[i].msg);}
 }

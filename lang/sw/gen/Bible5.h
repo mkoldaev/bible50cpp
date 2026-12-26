@@ -36,8 +36,6 @@ class Bible5
 	struct sw32	{ int val; const char *msg; };
 	struct sw33	{ int val; const char *msg; };
 	struct sw34	{ int val; const char *msg; };
-	struct sw35	{ int val; const char *msg; };
-	struct sw36	{ int val; const char *msg; };
 public:
 static void view1() {
 struct sw1 poems[] = {
@@ -1119,57 +1117,35 @@ size_t npoems = sizeof poems / sizeof poems[0];size_t i;for (i=0; i < npoems; ++
 }
 static void view33() {
 struct sw33 poems[] = {
-	{1, "2 Mafundisho yangu yatadondoka kama mvua, Maneno yangu yatatona-tona kama umande; Kama manyunyu juu ya majani mabichi; Kama matone ya mvua juu ya mimea. "},
-	{2, "3 Maana nitalitangaza Jina la Bwana; Mpeni ukuu Mungu wetu. "},
-	{3, "4 Yeye Mwamba, kazi yake ni kamilifu; Maana, njia zake zote ni haki. Mungu wa uaminifu, asiye na uovu, Yeye ndiye mwenye haki na adili. "},
-	{4, "5 Wametenda mambo ya uharibifu, Hawawi watoto wake, hii ndiyo ila yao; Wao ni kizazi chenye ukaidi, kilichopotoka. "},
-	{5, "6 Je! Mnamlipa Bwana hivi, Enyi watu wapumbavu na ujinga? Je! Yeye siye baba yako aliyekununua? Amekufanya, na kukuweka imara. "},
-	{6, "7 Kumbuka siku za kale, Tafakari miaka ya vizazi vingi; Mwulize baba yako, naye atakuonyesha; Wazee wako, nao watakuambia. "},
-	{7, "8 Yeye Aliye Juu alipowapa mataifa urithi wao, Alipowabagua wanadamu, Aliweka mipaka ya watu Kwa kadiri ya hesabu ya wana wa Israeli. "},
-	{8, "9 Maana, sehemu ya Bwana ni watu wake, Yakobo ni kura ya urithi wake. "},
-	{9, "10 Alimkuta katika nchi ya ukame, Na katika jangwa tupu litishalo; Alimzunguka, akamtunza; Akamhifadhi kama mboni ya jicho; "},
-	{10, "11 Mfano wa tai ataharikishaye kioto chake; Na kupapatika juu ya makinda yake, Alikunjua mbawa zake, akawatwaa, Akawachukua juu ya mbawa zake; "},
-	{11, "12 Bwana peke yake alimwongoza, Wala hapakuwa na mungu mgeni pamoja naye. "},
-	{12, "13 Alimpandisha mahali pa nchi palipoinuka, Naye akala mazao ya mashamba; Akamnyonyesha asali iliyotoka jabalini, Na mafuta yaliyotoka katika mwamba wa gumegume; "},
-	{13, "14 Siagi ya ng'ombe, na maziwa ya kondoo, Pamoja na mafuta ya wana-kondoo, Kondoo waume wa Kibashani, na mbuzi, Na unono wa ngano iliyo nzuri; Ukanywa divai, damu ya mizabibu. "},
-	{14, "15 Lakini Yeshuruni alinenepa, akapiga teke; Umenenepa, umekuwa mnene, umewanda; Ndipo akamwacha Mungu aliyemfanya, Akamdharau Mwamba wa wokovu wake. "},
-	{15, "16 Wakamtia wivu kwa miungu migeni, Wakamkasirisha kwa machukizo. "},
-	{16, "17 Walitoa sadaka kwa pepo, si Mungu, Kwa miungu wasiyoijua, Kwa miungu mipya iliyotokea siku zilizo karibu, Ambayo baba zenu hawakuiogopa. "},
-	{17, "18 Humkumbuki Mwamba aliyekuzaa, Mungu aliyekuzaa umemsahau. "},
-	{18, "19 Bwana akaona, akawachukia, Kwa sababu ya kukasirishwa na wanawe na binti zake. "},
-	{19, "20 Akasema, Nitawaficha uso wangu, Nitaona mwisho wao utakuwaje; Maana, ni kizazi cha ukaidi mwingi, Watoto wasio imani ndani yao. "},
-	{20, "21 Wamenitia wivu kwa kisicho Mungu; Wamenikasirisha kwa ubatili wao; Nami nitawatia wivu kwa wasio watu, Nami nitawakasirisha kwa taifa lipumbaalo. "},
-	{21, "22 Maana, moto umewashwa kwa hasira yangu, Unateketea hata chini ya kuzimu, Unakula dunia pamoja na mazao yake, Unaunguza misingi ya milima. "},
-	{22, "23 Nitaweka madhara juu yao chunguchungu; Nitawapiga kwa mishale yangu hata ikaishe; "},
-	{23, "24 Watakonda kwa njaa, wataliwa na makaa ya moto, Na uharibifu mkali; Nitawapelekea meno ya wanyama wakali, Pamoja na sumu ya wadudu watambaao mavumbini. "},
-	{24, "25 Nje upanga utawafifiliza Na ndani ya vyumba, utisho; Utaangamiza mvulana na msichana, Anyonyaye pamoja na mwenye mvi, "},
-	{25, "26 Nalisema, Ningewatawanyia mbali, Ningekomesha kumbukumbu lao kati ya wanadamu; "},
-	{26, "27 Isipokuwa naliogopa makamio ya adui, Adui zao wasije wakafikiri uongo, Wasije wakasema, Mkono wetu umetukuka, Wala Bwana hakuyafanya haya yote. "},
-	{27, "28 Maana hawa ni taifa wasio shauri, Wala fahamu hamna ndani yao. "},
-	{28, "29 Laiti wangekuwa na akili, hata wakafahamu haya, Ili watafakari mwisho wao. "},
-	{29, "30 Mmoja angefukuzaje watu elfu, Wawili wangekimbizaje elfu kumi, Kama Mwamba wao asingaliwauza, Kama Bwana asingaliwatoa? "},
-	{30, "31 Maana, Mwamba wao si kama Mwamba wetu, Hata adui zetu wenyewe ndivyo wahukumuvyo. "},
-	{31, "32 Maana, mzabibu wao ni mzabibu wa Sodoma, Nao ni wa mashamba ya Gomora; Zabibu zao ni zabibu za uchungu, Vichala vyao ni vichungu. "},
-	{32, "33 Mvinyo yao ni sumu ya majoka, Uchungu mkali wa nyoka. "},
-	{33, "34 Je! Haya hayakuwekwa akiba kwangu? Na kutiwa muhuri kati ya hazina yangu? "},
-	{34, "35 Kisasi ni changu mimi, na kulipa, Wakati itakapoteleza miguu yao; Maana siku ya msiba wao imekaribia, Na mambo yatakayowapata yatafanya haraka. "},
-	{35, "36 Kwa kuwa Bwana atawaamua watu wake, Atawahurumia watumwa wake, Aonapo ya kuwa nguvu zao zimeondoka, Na ya kuwa habaki mtu, aliyefungwa wala asiyefungwa, "},
-	{36, "37 Naye atasema, Iko wapi miungu yao, Mwamba ule walioutumaini; "},
-	{37, "38 Uliokula shahamu za sadaka zao, Na kunywa divai ya sadaka zao za kinywaji? Na waondoke na kuwasaidia ninyi; Na wawe hao himaya yenu. "},
-	{38, "39 Fahamu sasa ya kuwa Mimi, naam, Mimi ndiye, Wala hapana Mungu mwingine ila Mimi; Naua Mimi, nahuisha Mimi, Nimejeruhi, tena naponya; Wala hapana awezaye kuokoa katika mkono wangu, "},
-	{39, "40 Maana, nainua mkono wangu mbinguni, Na kusema, Kama Mimi niishivyo milele, "},
-	{40, "41 Nikiunoa upanga wangu wa umeme, Mkono wangu ukishika hukumu, Nitawatoza kisasi adui zangu, Nitawalipa wanaonichukia. "},
-	{41, "42 Nitailevya mishale yangu kwa damu, Na upanga wangu utakula nyama; Pamoja na damu ya waliouawa na waliotekwa nyara, Katika vichwa vya wakuu wa adui. "},
-	{42, "43 Furahini, enyi mataifa, pamoja na watu wake; Kwa maana atatwaa kisasi kwa damu ya watumwa wake, Atawatoza kisasi adui zake, Tena atafanya kafara kwa nchi yake, na watu wake. "},
-	{43, "44 Musa akaja akasema maneno haya yote ya wimbo huu masikioni mwa watu, yeye na Yoshua, mwana wa Nuni. "},
-	{44, "45 Musa akamaliza kuwaambia Israeli wote maneno haya yote; "},
-	{45, "46 akawaambia, Yawekeni mioyoni mwenu maneno yote ambayo nashuhudia kwenu hivi leo; nayo waamuruni watoto wenu, wayatunze na kuyafanya maneno yote ya torati hii. "},
-	{46, "47 Kwa maana si jambo lisilofaa kwenu; maana, ni maisha yenu, na kwa jambo hili mtazifanya siku zenu kuwa nyingi juu ya nchi mwivukiayo Yordani kuimiliki. "},
-	{47, "48 Bwana akasema na Musa siku iyo hiyo, akamwambia, "},
-	{48, "49 Kwea katika mlima huu wa Abarimu, mpaka kilima cha Nebo, kilicho katika nchi ya Moabu, kuelekea Yeriko; ukaangalie nchi ya Kanaani niwapayo wana wa Israeli kuimiliki; "},
-	{49, "50 ukafe katika kilima, huko ukweako, ukusanywe uwe pamoja na jamaa zako; kama alivyokufa nduguyo Haruni katika mlima wa Hori, akakusanywa awe pamoja na watu wake; "},
-	{50, "51 kwa sababu mlinikosa ninyi juu yangu katikati ya wana wa Israeli katika maji ya Meriba huko Kadeshi, katika bara ya Sini; kwa kuwa hamkunitakasa katikati ya wana wa Israeli. "},
-	{51, "52 Kwani utaiona hiyo nchi mbele yako, lakini hutakwenda huko kuingia hiyo nchi niwapayo wana wa Israeli. "},
+	{1, "1 Hii ndiyo baraka ya Musa, huyo mtu wa Mungu, aliyowabarikia wana wa Israeli kabla ya kufa kwake."},
+	{2, "2 Akasema,"},
+	{3, "3 Hakika awapenda hayo makabila ya watu; Watakatifu wake wote wamo mkononi mwako; Nao waliketi miguuni pako; Watapokea kila mmoja katika maneno yako."},
+	{4, "4 Musa alituagiza torati, Ni urithi kwa mkutano wa Yakobo."},
+	{5, "5 Akawa mfalme katika Yeshuruni, Walipokutanika wakuu wa watu, Makabila yote ya Israeli pamoja."},
+	{6, "6 Reubeni na aishi, asife; Lakini watu wake na wawe wachache."},
+	{7, "7 Na baraka ya Yuda ni hii; akasema, Isikize, Ee Bwana, sauti ya Yuda, Umlete ndani kwa watu wake; Alijitetea kwa mikono yake; Nawe utakuwa msaada juu ya adui zake."},
+	{8, "8 Akamnena Lawi, Thumimu yako na Urimu yako vina mtakatifu wako, Uliyemjaribu huko Masa; Ukateta naye kwenye maji ya Meriba."},
+	{9, "9 Aliyemtaja baba yake na mama yake, Mimi sikumwona; Wala nduguze hakuwakubali; Wala hakuwajua watoto wake mwenyewe; Maana wameliangalia neno lako, Wamelishika agano lako."},
+	{10, "10 Watamfundisha Yakobo hukumu zako, Na Israeli torati yako, Wataweka uvumba mbele zako, Na sadaka nzima za kuteketezwa madhabahuni mwako."},
+	{11, "11 Ee Bwana, ubariki mali zake, Utakabali kazi ya mikono yake; Uwapige viuno vyao waondokao juu yake, Na wenye kumchukia, wasiinuke tena."},
+	{12, "12 Akamnena Benyamini, Mpenzi wa Bwana atakaa salama kwake; Yuamfunika mchana kutwa, Naye hukaa kati ya mabega yake."},
+	{13, "13 Na Yusufu akamnena, Nchi yake na ibarikiwe na Bwana; Kwa vitu vya thamani vya mbinguni, kwa huo umande, Na kwa kilindi kilalacho chini,"},
+	{14, "14 Na kwa vitu vilivyo bora vya matunda ya jua, Na kwa vitu vilivyo bora vya maongeo ya miezi,"},
+	{15, "15 Na kwa vitu viteule vya milima ya kale, Na kwa vitu vilivyo bora vya vilima vya milele,"},
+	{16, "16 Na kwa vitu vilivyo bora vya nchi, na kujaa kwake, Na uradhi wake aliyekaa ndani ya kile kijiti; Na ije baraka juu ya kichwa chake Yusufu, Juu ya utosi wa kichwa chake aliyetengwa na nduguze."},
+	{17, "17 Mzaliwa wa kwanza wa ng'ombe wake mume, enzi ni yake; Na pembe zake ni pembe za nyati; Kwa hizo atayasukuma mataifa yote, hata ncha za nchi; Nao ni makumi ya maelfu ya Efraimu, Nao ni maelfu ya Manase."},
+	{18, "18 Na Zabuloni akamnena, Furahi Zabuloni, katika kutoka kwako;"},
+	{19, "19 Watayaita mataifa waje mlimani; Wakasongeze huko sadaka za haki; Kwa kuwa watanyonya wingi wa bahari, Na akiba zilizofichamana za mchangani."},
+	{20, "20 Na Gadi akamnena, Na abarikiwe amwongezaye Gadi; Yeye hukaa kama simba mke, Hurarua mkono, naam, na utosi wa kichwa."},
+	{21, "21 Akajichagulia sehemu ya kwanza, Kwani ndiko lilikowekwa fungu la mtoa-sheria; Akaja pamoja na wakuu wa watu, Akaitekeleza haki ya Bwana, Na hukumu zake kwa Israeli."},
+	{22, "22 Na Dani akamnena, Dani ni mwana-simba, Arukaye kutoka Bashani."},
+	{23, "23 Na Naftali akamnena, Ee Naftali, uliyeshiba fadhili, Uliyejawa na baraka ya Bwana; Umiliki magharibi na kusini."},
+	{24, "24 Na Asheri akamnena, Na abarikiwe Asheri kwa watoto; Na akubaliwe katika nduguze, Na achovye mguu wake katika mafuta."},
+	{25, "25 Makomeo yako yatakuwa ya chuma na shaba; Na kadiri ya siku zako ndivyo zitakavyokuwa nguvu zako."},
+	{26, "26 Hapana aliyefanana na Mungu, Ee Yeshuruni, Ajaye amepanda juu ya mbingu ili akusaidie. Na juu ya mawingu katika utukufu wake."},
+	{27, "27 Mungu wa milele ndiye makazi yako, Na mikono ya milele i chini yako. Na mbele yako amemsukumia mbali adui; Akasema, Angamiza."},
+	{28, "28 Na Israeli anakaa salama, Chemchemi ya Yakobo peke yake, Katika nchi ya ngano na divai; Naam, mbingu zake zadondoza umande."},
+	{29, "29 U heri, Israeli. Ni nani aliye kama wewe, taifa lililookolewa na Bwana! Ndiye ngao ya msaada wako, Na upanga wa utukufu wako; Na adui zako watajitiisha chini yako, Nawe utapakanyaga mahali pao pa juu."},
 };
 size_t npoems = sizeof poems / sizeof poems[0];size_t i;for (i=0; i < npoems; ++i) {printf("%s\n", poems[i].msg);}
 }
@@ -1187,56 +1163,6 @@ struct sw34 poems[] = {
 	{10, "10 Wala hajainuka tena katika Israeli nabii kama Musa, ambaye Bwana alimjua uso kwa uso;"},
 	{11, "11 katika ishara zote na maajabu yote, ambayo Bwana alimtuma kuyatenda katika nchi ya Misri, kwa Farao, na kwa watumishi wake wote, na kwa nchi yake yote;"},
 	{12, "12 na katika ule mkono wa nguvu wote, tena katika ule utisho mkuu wote, alioutenda Musa machoni pa Israeli wote."},
-};
-size_t npoems = sizeof poems / sizeof poems[0];size_t i;for (i=0; i < npoems; ++i) {printf("%s\n", poems[i].msg);}
-}
-static void view35() {
-struct sw35 poems[] = {
-	{1, "2 Akasema,Bwana alitoka Sinai,Akawaondokea kutoka Seiri;Aliangaza katika kilima cha Parani,Akaja Meribath-Kadeshi.Upande wake wa kuume Palikuwa na sheria ya moto-moto kwao. "},
-	{2, "3 Hakika awapenda hayo makabila ya watu; Watakatifu wake wote wamo mkononi mwako; Nao waliketi miguuni pako; Watapokea kila mmoja katika maneno yako. "},
-	{3, "4 Musa alituagiza torati, Ni urithi kwa mkutano wa Yakobo. "},
-	{4, "5 Akawa mfalme katika Yeshuruni, Walipokutanika wakuu wa watu, Makabila yote ya Israeli pamoja. "},
-	{5, "6 Reubeni na aishi, asife; Lakini watu wake na wawe wachache. "},
-	{6, "7 Na baraka ya Yuda ni hii; akasema, Isikize, Ee Bwana, sauti ya Yuda, Umlete ndani kwa watu wake; Alijitetea kwa mikono yake; Nawe utakuwa msaada juu ya adui zake. "},
-	{7, "8 Akamnena Lawi, Thumimu yako na Urimu yako vina mtakatifu wako, Uliyemjaribu huko Masa; Ukateta naye kwenye maji ya Meriba. "},
-	{8, "9 Aliyemtaja baba yake na mama yake, Mimi sikumwona; Wala nduguze hakuwakubali; Wala hakuwajua watoto wake mwenyewe; Maana wameliangalia neno lako, Wamelishika agano lako. "},
-	{9, "10 Watamfundisha Yakobo hukumu zako, Na Israeli torati yako, Wataweka uvumba mbele zako, Na sadaka nzima za kuteketezwa madhabahuni mwako. "},
-	{10, "11 Ee Bwana, ubariki mali zake, Utakabali kazi ya mikono yake; Uwapige viuno vyao waondokao juu yake, Na wenye kumchukia, wasiinuke tena. "},
-	{11, "12 Akamnena Benyamini, Mpenzi wa Bwana atakaa salama kwake; Yuamfunika mchana kutwa, Naye hukaa kati ya mabega yake. "},
-	{12, "13 Na Yusufu akamnena, Nchi yake na ibarikiwe na Bwana; Kwa vitu vya thamani vya mbinguni, kwa huo umande, Na kwa kilindi kilalacho chini, "},
-	{13, "14 Na kwa vitu vilivyo bora vya matunda ya jua, Na kwa vitu vilivyo bora vya maongeo ya miezi, "},
-	{14, "15 Na kwa vitu viteule vya milima ya kale, Na kwa vitu vilivyo bora vya vilima vya milele, "},
-	{15, "16 Na kwa vitu vilivyo bora vya nchi, na kujaa kwake, Na uradhi wake aliyekaa ndani ya kile kijiti; Na ije baraka juu ya kichwa chake Yusufu, Juu ya utosi wa kichwa chake aliyetengwa na nduguze. "},
-	{16, "17 Mzaliwa wa kwanza wa ng'ombe wake mume, enzi ni yake; Na pembe zake ni pembe za nyati; Kwa hizo atayasukuma mataifa yote, hata ncha za nchi; Nao ni makumi ya maelfu ya Efraimu, Nao ni maelfu ya Manase. "},
-	{17, "18 Na Zabuloni akamnena, Furahi Zabuloni, katika kutoka kwako; "},
-	{18, "19 Watayaita mataifa waje mlimani; Wakasongeze huko sadaka za haki; Kwa kuwa watanyonya wingi wa bahari, Na akiba zilizofichamana za mchangani. "},
-	{19, "20 Na Gadi akamnena, Na abarikiwe amwongezaye Gadi; Yeye hukaa kama simba mke, Hurarua mkono, naam, na utosi wa kichwa. "},
-	{20, "21 Akajichagulia sehemu ya kwanza, Kwani ndiko lilikowekwa fungu la mtoa-sheria; Akaja pamoja na wakuu wa watu, Akaitekeleza haki ya Bwana, Na hukumu zake kwa Israeli. "},
-	{21, "22 Na Dani akamnena, Dani ni mwana-simba, Arukaye kutoka Bashani. "},
-	{22, "23 Na Naftali akamnena, Ee Naftali, uliyeshiba fadhili, Uliyejawa na baraka ya Bwana; Umiliki magharibi na kusini. "},
-	{23, "24 Na Asheri akamnena, Na abarikiwe Asheri kwa watoto; Na akubaliwe katika nduguze, Na achovye mguu wake katika mafuta. "},
-	{24, "25 Makomeo yako yatakuwa ya chuma na shaba; Na kadiri ya siku zako ndivyo zitakavyokuwa nguvu zako. "},
-	{25, "26 Hapana aliyefanana na Mungu, Ee Yeshuruni, Ajaye amepanda juu ya mbingu ili akusaidie. Na juu ya mawingu katika utukufu wake. "},
-	{26, "27 Mungu wa milele ndiye makazi yako, Na mikono ya milele i chini yako. Na mbele yako amemsukumia mbali adui; Akasema, Angamiza. "},
-	{27, "28 Na Israeli anakaa salama, Chemchemi ya Yakobo peke yake, Katika nchi ya ngano na divai; Naam, mbingu zake zadondoza umande. "},
-	{28, "29 U heri, Israeli. Ni nani aliye kama wewe, taifa lililookolewa na Bwana! Ndiye ngao ya msaada wako, Na upanga wa utukufu wako; Na adui zako watajitiisha chini yako, Nawe utapakanyaga mahali pao pa juu. "},
-};
-size_t npoems = sizeof poems / sizeof poems[0];size_t i;for (i=0; i < npoems; ++i) {printf("%s\n", poems[i].msg);}
-}
-static void view36() {
-struct sw36 poems[] = {
-	{1, "1 Musa akapanda kutoka uwanda wa Moabu mpaka mlima Nebo, hata kilele cha Pisga kukabili Yeriko. Bwana akamwonyesha nchi yote ya Gileadi hata Dani; "},
-	{2, "2 na Naftali yote, na nchi ya Efraimu na Manase, na nchi yote ya Yuda, mpaka bahari ya magharibi; "},
-	{3, "3 na Negebu, na uwanja wa bonde la Yeriko, mji wa mitende, hata mpaka Soari. "},
-	{4, "4 Bwana akamwambia, Hii ndiyo nchi niliyowaapia Ibrahimu, na Isaka, na Yakobo, nikisema, Nitawapa wazao wako. Basi nimekuonyesha kwa macho yako, lakini hutavuka huko. "},
-	{5, "5 Basi Musa, mtumishi wa Bwana, akafa huko, katika nchi ya Moabu, kwa neno la Bwana. "},
-	{6, "6 Akamzika bondeni, katika nchi ya Moabu, kukabili Beth-peori; lakini hapana mtu ajuaye kaburi lake hata leo. "},
-	{7, "7 Musa alikuwa mtu wa miaka mia na ishirini alipokufa; jicho lake halikupofuka, wala nguvu za mwili wake hazikupunguka. "},
-	{8, "8 Wana wa Israeli wakamwombolezea Musa katika uwanda wa Moabu siku thelathini; basi siku za maombolezo ya matanga ya Musa zikaisha. "},
-	{9, "9 Na Yoshua, mwana wa Nuni, alikuwa amejaa roho ya hekima; maana Musa alikuwa amemwekea mikono yake juu yake; wana wa Israeli wakamsikiliza, wakafanya kama Bwana alivyomwamuru Musa. "},
-	{10, "10 Wala hajainuka tena katika Israeli nabii kama Musa, ambaye Bwana alimjua uso kwa uso; "},
-	{11, "11 katika ishara zote na maajabu yote, ambayo Bwana alimtuma kuyatenda katika nchi ya Misri, kwa Farao, na kwa watumishi wake wote, na kwa nchi yake yote; "},
-	{12, "12 na katika ule mkono wa nguvu wote, tena katika ule utisho mkuu wote, alioutenda Musa machoni pa Israeli wote. "},
 };
 size_t npoems = sizeof poems / sizeof poems[0];size_t i;for (i=0; i < npoems; ++i) {printf("%s\n", poems[i].msg);}
 }

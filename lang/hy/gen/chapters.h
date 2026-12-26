@@ -437,6 +437,7 @@ void book15() {
 	else if(chapter==7) Bible15::view7();
 	else if(chapter==8) Bible15::view8();
 	else if(chapter==9) Bible15::view9();
+	else if(chapter==10) Bible15::view10();
 }
 void book16() {
 	if(chapter==1) Bible16::view1();
@@ -1009,16 +1010,6 @@ void book39() {
 	else if(chapter==2) Bible39::view2();
 	else if(chapter==3) Bible39::view3();
 	else if(chapter==4) Bible39::view4();
-	else if(chapter==5) Bible39::view5();
-	else if(chapter==6) Bible39::view6();
-	else if(chapter==7) Bible39::view7();
-	else if(chapter==8) Bible39::view8();
-	else if(chapter==9) Bible39::view9();
-	else if(chapter==10) Bible39::view10();
-	else if(chapter==11) Bible39::view11();
-	else if(chapter==12) Bible39::view12();
-	else if(chapter==13) Bible39::view13();
-	else if(chapter==14) Bible39::view14();
 }
 void book40() {
 	if(chapter==1) Bible40::view1();

@@ -664,7 +664,6 @@ void book19() {
 	else if(chapter==149) Bible19::view149();
 	else if(chapter==150) Bible19::view150();
 	else if(chapter==151) Bible19::view151();
-	else if(chapter==152) Bible19::view152();
 }
 void book20() {
 	if(chapter==1) Bible20::view1();

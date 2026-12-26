@@ -14,8 +14,6 @@ class Bible27
 	struct pt10	{ int val; const char *msg; };
 	struct pt11	{ int val; const char *msg; };
 	struct pt12	{ int val; const char *msg; };
-	struct pt13	{ int val; const char *msg; };
-	struct pt14	{ int val; const char *msg; };
 public:
 static void view1() {
 struct pt1 poems[] = {
@@ -431,16 +429,6 @@ struct pt12 poems[] = {
 	{11, "11 E desde o tempo em que o holocausto contínuo for tirado, e estabelecida a abominação desoladora, haverá mil duzentos e noventa dias."},
 	{12, "12 Bem-aventurado é o que espera e chega aos mil trezentos e trinta e cinco dias."},
 	{13, "13 Tu, porém, vai-te, até que chegue o fim; pois descansarás, e estarás no teu quinhão ao fim dos dias."},
-};
-size_t npoems = sizeof poems / sizeof poems[0];size_t i;for (i=0; i < npoems; ++i) {printf("%s\n", poems[i].msg);}
-}
-static void view13() {
-struct pt13 poems[] = {
-};
-size_t npoems = sizeof poems / sizeof poems[0];size_t i;for (i=0; i < npoems; ++i) {printf("%s\n", poems[i].msg);}
-}
-static void view14() {
-struct pt14 poems[] = {
 };
 size_t npoems = sizeof poems / sizeof poems[0];size_t i;for (i=0; i < npoems; ++i) {printf("%s\n", poems[i].msg);}
 }

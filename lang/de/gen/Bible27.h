@@ -14,8 +14,6 @@ class Bible27
 	struct de10	{ int val; const char *msg; };
 	struct de11	{ int val; const char *msg; };
 	struct de12	{ int val; const char *msg; };
-	struct de13	{ int val; const char *msg; };
-	struct de14	{ int val; const char *msg; };
 public:
 static void view1() {
 struct de1 poems[] = {
@@ -431,16 +429,6 @@ struct de12 poems[] = {
 	{11, "11 Und von der Zeit an, da das beständige Opfer beseitigt und der Greuel der Verwüstung aufgestellt wird, sind 1290 Tage."},
 	{12, "12 Wohl dem, der ausharrt und 1335 Tage erreicht!"},
 	{13, "13 Du aber gehe hin, bis das Ende kommt! Du darfst nun ruhen und sollst dereinst auferstehen zu deinem Erbteil am Ende der Tage. "},
-};
-size_t npoems = sizeof poems / sizeof poems[0];size_t i;for (i=0; i < npoems; ++i) {printf("%s\n", poems[i].msg);}
-}
-static void view13() {
-struct de13 poems[] = {
-};
-size_t npoems = sizeof poems / sizeof poems[0];size_t i;for (i=0; i < npoems; ++i) {printf("%s\n", poems[i].msg);}
-}
-static void view14() {
-struct de14 poems[] = {
 };
 size_t npoems = sizeof poems / sizeof poems[0];size_t i;for (i=0; i < npoems; ++i) {printf("%s\n", poems[i].msg);}
 }
