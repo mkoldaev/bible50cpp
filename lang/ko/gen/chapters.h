@@ -510,6 +510,7 @@ void book18() {
 	else if(chapter==39) Bible18::view39();
 	else if(chapter==40) Bible18::view40();
 	else if(chapter==41) Bible18::view41();
+	else if(chapter==42) Bible18::view42();
 }
 void book19() {
 	if(chapter==1) Bible19::view1();
@@ -1271,6 +1272,7 @@ void book60() {
 	else if(chapter==2) Bible60::view2();
 	else if(chapter==3) Bible60::view3();
 	else if(chapter==4) Bible60::view4();
+	else if(chapter==5) Bible60::view5();
 }
 void book61() {
 	if(chapter==1) Bible61::view1();

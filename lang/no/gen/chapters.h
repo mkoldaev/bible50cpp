@@ -665,6 +665,37 @@ void book19() {
 	else if(chapter==150) Bible19::view150();
 }
 void book20() {
+	if(chapter==1) Bible20::view1();
+	else if(chapter==2) Bible20::view2();
+	else if(chapter==3) Bible20::view3();
+	else if(chapter==4) Bible20::view4();
+	else if(chapter==5) Bible20::view5();
+	else if(chapter==6) Bible20::view6();
+	else if(chapter==7) Bible20::view7();
+	else if(chapter==8) Bible20::view8();
+	else if(chapter==9) Bible20::view9();
+	else if(chapter==10) Bible20::view10();
+	else if(chapter==11) Bible20::view11();
+	else if(chapter==12) Bible20::view12();
+	else if(chapter==13) Bible20::view13();
+	else if(chapter==14) Bible20::view14();
+	else if(chapter==15) Bible20::view15();
+	else if(chapter==16) Bible20::view16();
+	else if(chapter==17) Bible20::view17();
+	else if(chapter==18) Bible20::view18();
+	else if(chapter==19) Bible20::view19();
+	else if(chapter==20) Bible20::view20();
+	else if(chapter==21) Bible20::view21();
+	else if(chapter==22) Bible20::view22();
+	else if(chapter==23) Bible20::view23();
+	else if(chapter==24) Bible20::view24();
+	else if(chapter==25) Bible20::view25();
+	else if(chapter==26) Bible20::view26();
+	else if(chapter==27) Bible20::view27();
+	else if(chapter==28) Bible20::view28();
+	else if(chapter==29) Bible20::view29();
+	else if(chapter==30) Bible20::view30();
+	else if(chapter==31) Bible20::view31();
 }
 void book21() {
 	if(chapter==1) Bible21::view1();
@@ -681,6 +712,14 @@ void book21() {
 	else if(chapter==12) Bible21::view12();
 }
 void book22() {
+	if(chapter==1) Bible22::view1();
+	else if(chapter==2) Bible22::view2();
+	else if(chapter==3) Bible22::view3();
+	else if(chapter==4) Bible22::view4();
+	else if(chapter==5) Bible22::view5();
+	else if(chapter==6) Bible22::view6();
+	else if(chapter==7) Bible22::view7();
+	else if(chapter==8) Bible22::view8();
 }
 void book23() {
 	if(chapter==1) Bible23::view1();
